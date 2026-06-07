@@ -1,0 +1,23 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    background-image: url(images/bg.jpg);
+    height: 78vh;
+}
+
+.box{
+    height:78vh;
+    width:100%;
+    background-color: black;
+    opacity:0.44;
+
+}
+
+.main nav{
+    background-color: red;
+    
+}
+
